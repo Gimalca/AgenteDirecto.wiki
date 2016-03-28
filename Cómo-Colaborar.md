@@ -11,27 +11,42 @@
 
  Al repositorio central de [AgenteDirecto](https://github.com/Gimalca/AgenteDirecto) no tendremos acceso, por ende debemos tener una copia en nuesta cuenta de github.
 
-1. Realizar fork del repositorio central ![fork](http://i.imgur.com/Da8LJQN.png)
-2. Clonar el proyecto en nuestra máquina 
+* Realizar fork del repositorio central ![fork](http://i.imgur.com/Da8LJQN.png)
+* Clonar el proyecto en nuestra máquina 
 ```bash 
 git clone git@github.com:tu-usuario/AgenteDirecto.git 
 ```
-3. Entramos al directorio 
+* Entramos al directorio 
 ```bash 
 cd agentedirecto
 ```
 
 ## Ramas
- El proyecto utiliza 2 ramas **master** y **develop**, para el [deployment](https://en.wikipedia.org/wiki/Software_deployment) en el servidor _producción_ y _desarrollo_ respectivamente
+ El proyecto utiliza 2 ramas _**master**_ y **develop**, para el [deployment](https://en.wikipedia.org/wiki/Software_deployment) en el servidor _producción_ y _desarrollo_ respectivamente. Por ende utilizaremos solo la rama _**develop**_ para mantener e integrar nuestro codigo
 
-1. Comprobamos la rama actual
+* Comprobamos la rama actual
 ```bash 
 git branch 
-``
-2. Cambiamos a la rama _develop_
+```
+* Cambiamos a la rama **_develop_**
 ```bash 
 git checkout develop 
-``
+```
+
+## Repositorio remoto
+ Para actualizar los cambios del repositorio central [AgenteDirecto](https://github.com/Gimalca/AgenteDirecto), se debe agregar a nuestra configuracion con el nombre _**Upstream**_ .
+
+* Agregamos el repositorio central
+```bash 
+git remote add upstream git@github.com:Gimalca/AgenteDirecto.git 
+```
+* Verificamos que se agregó el repositorio **_upstream_**
+```bash 
+git remote -v 
+```
+
+
+
 
 
  
