@@ -1,5 +1,5 @@
 
- Esta es una guía rápida para empezar a trabajar y colaborar con el repositorio principal a través de Pull Request con el proyecto AgenteDirecto.
+ Esta es una guía rápida para configurar el repositorio de AgenteDirecto.
 
 ## Links de utilidad
 [_Trabajar con github y pullrequest_](https://youtu.be/T8Pl0odxBHc) _Video explicativo en youtube_   
