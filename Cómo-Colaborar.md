@@ -45,7 +45,7 @@ git remote add upstream git@github.com:Gimalca/AgenteDirecto.git
 git remote -v 
 ```
 
-#Mantener cambios
+## Mantener cambios
  Para mantener y actualizar el avance en el código del proyecto debemos realizar **pull** al repositorio central **_upstream_** y push a nuestro repositorio personal **_origin_**
 * Actualizar cambios desde **_upstream_**
 ```bash 
@@ -55,8 +55,21 @@ git pull upstream develop
 ```bash 
 git push origin develop
 ```
+## Integración al repositorio principal
+ Una vez tengamos el código actualizado en nuestro repositorio personal podemos crear un **Pull request** en **_github_** para solicitar que se integre nuestro código al repositorio central.
 
-#Pull Request
+ * Entramos en github a nuestro repositorio personal
+ * Seleccionamos ![New Pullrequest](http://i.imgur.com/5ZqLmUW.png)  
+ * Indicamos Repositorio de destino y Repositorio de origen al igual que la rama
+![](http://i.imgur.com/f3tICPZ.png)
+ * Creamos el pull request 
+  ![](http://i.imgur.com/VvK6Avp.png)
+
+
+ 
+
+ 
+
 
 
 
