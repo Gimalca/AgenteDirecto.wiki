@@ -1,4 +1,3 @@
-# Github y PullRequest
 
  Esta es una guía rápida para empezar a trabajar y colaborar con el repositorio principal a través de Pull Request con el proyecto AgenteDirecto.
 
